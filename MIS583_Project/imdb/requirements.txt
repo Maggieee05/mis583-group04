@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+datasets
+accelerate
+scikit-learn
+numpy
+pandas
+tqdm
